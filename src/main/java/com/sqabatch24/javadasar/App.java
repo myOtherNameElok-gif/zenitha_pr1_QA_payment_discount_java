@@ -14,11 +14,24 @@ public class App
     }
     public static void main(String[] args) {
 
-        for (int i = 0; condition(i); i++) { //HATI-HATI i++ ilang, INFINITE LOOP
-                System.out.println("Jumlah i- "+i); 
-                for (int j=0; condition(j);j++){
-                        System.out.println("\tJumlah j- "+j);
+        int x = 0; //control variabel initializer
+
+        while (x<=5) {
+                System.out.println(x);
+                x++;
+        }
+
+        int y = 0;
+
+
+        while (condition(y)) {
+                System.out.println("Y >= "+y);
+                int n = 0;
+                while (condition(n)) {
+                        System.out.println("\tn => "+n);
+                        n++;
                 }
+                y++;
         }
                 
 // P04/B
