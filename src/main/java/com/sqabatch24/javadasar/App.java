@@ -14,25 +14,11 @@ public class App
     }
     public static void main(String[] args) {
 
-        int x = 0; //control variabel initializer
-
-        while (x<=5) {
-                System.out.println(x);
-                x++;
-        }
-
-        int y = 0;
-
-
-        while (condition(y)) {
-                System.out.println("Y >= "+y);
-                int n = 0;
-                while (condition(n)) {
-                        System.out.println("\tn => "+n);
-                        n++;
-                }
-                y++;
-        }
+        int y = 10;
+        
+        do {
+                System.out.println(y);
+        } while (y<5);
                 
 // P04/B
     }
