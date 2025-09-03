@@ -13,12 +13,28 @@ public class App
         return i <= totalLoop;
     }
     public static void main(String[] args) {
+        int todo = 0;
+        int tasks = 10;
+        while (todo <tasks) {
+                System.out.println(todo);
+                todo++;
+                if (todo == 6){
+                        break;
+                }
 
-        int y = 10;
-        
-        do {
-                System.out.println(y);
-        } while (y<5);
+        }
+        System.out.println("==============================");
+
+        int myTodo =0;
+        int allTask = 20;
+
+        while (myTodo < allTask){
+                myTodo++;
+                if (myTodo %4 ==0) {
+                        continue;
+                }
+                System.out.println(myTodo);
+        }
                 
 // P04/B
     }
