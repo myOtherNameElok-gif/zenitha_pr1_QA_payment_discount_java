@@ -11,51 +11,40 @@ public class App
 
 
     public static void main(String[] args) {
-        int[] nilai ={
-                1, //index-0
-                2, //index-1
-                3, //index-3
-                4, //index-4
-                5, //index-5
-                6,
-                7,
-                8,
-                9,
-                10,
-                11,
-                12,
-        };
         
-        for (int i = 0; i <nilai.length; i++){ //jangan <=
-                System.out.println("Nilai ke-"+i+ " adalah = " +nilai[i]);
-        }
-
-                /* enak diliat mata manusia
-                for (int i = 0; i <nilai.length; i++){ //jangan <=
-                System.out.println("Nilai ke-"+(i+1)+ " adalah = " +nilai[i]);
-        }*/
-
-        String[] daftarBelanja = {
-                "Pepsodent",
-                "Lifbuoy",
-                "Lada bubuk",
-                "bawang putih",
-                "kenzo",
-        };
-
-        for (String barang : daftarBelanja) //for (String namaVarBaru : var_ygAda)
-        {
-                System.out.println(barang);
-        }
 
         /*
          buatlah sebuah program untuk input kasir sederhana
          */
 
         Scanner sn = new Scanner(System.in);
-        System.out.print("Masukkan Angka ");
-        int tampungan = sn.nextInt();
-        System.out.println(tampungan);
+        //req jumlah barang
+        System.out.println("Masukkan jumlah barang: ");
+        int jumlahBarang = sn.nextInt();
+
+        //buat array kosongan
+        int[] harga = new int[jumlahBarang];
+
+        for (int i = 0; i <jumlahBarang; i++) {
+                System.out.println("Harga barang ke-" + (i+1)+"");
+                harga[i] = sn.nextInt();
+        }
+
+        //rumus total
+        int total = 0; //batas awal
+        for (int i=0;i <jumlahBarang; i++){
+                total += harga[i];
+        }
+
+        //struk
+        System.out.println("\nStruk Belanja");
+        for (int i=0; i<jumlahBarang; i++){
+                System.out.println("Barang ke- "+(i+1)+"= Rp"+harga[i]);
+        }
+        System.out.println("Total harga: Rp"+total);
+
+
+
 
 
 
