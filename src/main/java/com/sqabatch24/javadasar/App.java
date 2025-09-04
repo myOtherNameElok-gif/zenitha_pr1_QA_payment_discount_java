@@ -1,5 +1,7 @@
 package com.sqabatch24.javadasar;
 
+import java.util.Scanner;
+
 /**
  * Hello world!
  *
@@ -24,16 +26,37 @@ public class App
                 12,
         };
         
-        int[] nilaiHasilCopy = new int[5];
-        nilaiHasilCopy[0] = nilai[0];
-        
+        for (int i = 0; i <nilai.length; i++){ //jangan <=
+                System.out.println("Nilai ke-"+i+ " adalah = " +nilai[i]);
+        }
 
-        System.out.println(nilai[3]);
-        //System.out.println(nilai[12])); ERROR
-        //System.out.println(nilai[-1]); ERROR
-        System.out.println(nilai.length);
+                /* enak diliat mata manusia
+                for (int i = 0; i <nilai.length; i++){ //jangan <=
+                System.out.println("Nilai ke-"+(i+1)+ " adalah = " +nilai[i]);
+        }*/
 
-        System.out.println(nilaiHasilCopy[4]);
+        String[] daftarBelanja = {
+                "Pepsodent",
+                "Lifbuoy",
+                "Lada bubuk",
+                "bawang putih",
+                "kenzo",
+        };
+
+        for (String barang : daftarBelanja) //for (String namaVarBaru : var_ygAda)
+        {
+                System.out.println(barang);
+        }
+
+        /*
+         buatlah sebuah program untuk input kasir sederhana
+         */
+
+        Scanner sn = new Scanner(System.in);
+        System.out.print("Masukkan Angka ");
+        int tampungan = sn.nextInt();
+        System.out.println(tampungan);
+
 
 
 // P04/B
