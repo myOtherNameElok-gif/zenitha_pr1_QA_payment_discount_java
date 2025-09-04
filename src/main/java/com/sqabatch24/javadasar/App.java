@@ -15,33 +15,35 @@ public class App
 
         /*
          buatlah sebuah program untuk input kasir sederhana
+        * masukkan price: 99
+         * ketik 99 untuk exit
          */
 
-        Scanner sn = new Scanner(System.in);
-        //req jumlah barang
-        System.out.println("Masukkan jumlah barang: ");
-        int jumlahBarang = sn.nextInt();
+        int[] prices = new int[10];
+        int index =0;
+        int total = 0;
 
-        //buat array kosongan
-        int[] harga = new int[jumlahBarang];
+        while (index<prices.length){
+                Scanner scanner = new Scanner(System.in);
+                System.out.println("Harga barang ke-" + (index+1)+ "= ");
 
-        for (int i = 0; i <jumlahBarang; i++) {
-                System.out.println("Harga barang ke-" + (i+1)+"");
-                harga[i] = sn.nextInt();
+                int temp = scanner.nextInt();
+
+                if(temp ==99){
+                        break;
+                }
+                prices[index] = temp;
+                index++;
         }
 
-        //rumus total
-        int total = 0; //batas awal
-        for (int i=0;i <jumlahBarang; i++){
-                total += harga[i];
+        for (int price: prices){
+                total = total + price;
         }
 
-        //struk
-        System.out.println("\nStruk Belanja");
-        for (int i=0; i<jumlahBarang; i++){
-                System.out.println("Barang ke- "+(i+1)+"= Rp"+harga[i]);
-        }
-        System.out.println("Total harga: Rp"+total);
+        System.out.println("Total: "+total);
+
+
+        
 
 
 
