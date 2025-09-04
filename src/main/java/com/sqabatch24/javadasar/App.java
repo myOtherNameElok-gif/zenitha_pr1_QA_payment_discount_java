@@ -10,47 +10,41 @@ public class App
 {
 
 
-    public static void main(String[] args) {
-        
+    public static void main(String[] args) { //berikut adalah contoh array multidimensi, maka kurung sikunya x2 yang artinya, array 2D
+        int[][] x = { //[baris][kolom]
+                {1,2,3,4},
+                {5,6,7,8},
+                {9,10,11,12},
+                {13,14,15,16}
+        };
 
-        /*
-         buatlah sebuah program untuk input kasir sederhana
-        * masukkan price: 99
-         * ketik 99 untuk exit
-         */
+        System.out.println(x[1][2]); //7, pakai visualisasi tabel excel
 
-        int[] prices = new int[10];
-        int index =0;
-        int total = 0;
+        System.out.println(x[3][2]); //15
 
-        while (index<prices.length){
-                Scanner scanner = new Scanner(System.in);
-                System.out.println("Harga barang ke-" + (index+1)+ "= ");
 
-                int temp = scanner.nextInt();
-
-                if(temp ==99){
-                        break;
+        //kalo langsung dilooping, dia muncul barisnya dulu
+ 
+        /*for (int[] baris: x) {
+                for (int value:baris) {
+                        System.out.println(value);
                 }
-                prices[index] = temp;
-                index++;
+        }*/
+
+        for (int baris = 0; baris <x.length;baris++){
+                for (int kolom = 0; kolom< x[baris].length; kolom++){
+                        int cell = x[baris][kolom];
+                        System.out.println("baris ke-"+baris+" kolom ke- "+kolom+ " nilainya adalah= "+cell);
+                }
         }
 
-        for (int price: prices){
-                total = total + price;
-        }
+                // Challenge
 
-        System.out.println("Total: "+total);
+        // berikut adalah map untuk game
+        // map yang sisa bagi 3 = 0 adalah
+        // tempat enemy berada, hindari map itu
+        // spawn -> nyatet letak koordinat musuh (x % 3 = 0).
 
-
-        
-
-
-
-
-
-
-// P04/B
     }
 
 
