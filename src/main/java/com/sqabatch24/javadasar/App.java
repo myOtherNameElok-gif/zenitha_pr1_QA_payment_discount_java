@@ -8,34 +8,34 @@ public class App
 {
 
 
-    public static boolean condition(int i) {
-        int totalLoop = 5;
-        return i <= totalLoop;
-    }
     public static void main(String[] args) {
-        int todo = 0;
-        int tasks = 10;
-        while (todo <tasks) {
-                System.out.println(todo);
-                todo++;
-                if (todo == 6){
-                        break;
-                }
+        int[] nilai ={
+                1, //index-0
+                2, //index-1
+                3, //index-3
+                4, //index-4
+                5, //index-5
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+        };
+        
+        int[] nilaiHasilCopy = new int[5];
+        nilaiHasilCopy[0] = nilai[0];
+        
 
-        }
-        System.out.println("==============================");
+        System.out.println(nilai[3]);
+        //System.out.println(nilai[12])); ERROR
+        //System.out.println(nilai[-1]); ERROR
+        System.out.println(nilai.length);
 
-        int myTodo =0;
-        int allTask = 20;
+        System.out.println(nilaiHasilCopy[4]);
 
-        while (myTodo < allTask){
-                myTodo++;
-                if (myTodo %4 ==0) {
-                        continue;
-                }
-                System.out.println(myTodo);
-        }
-                
+
 // P04/B
     }
 
