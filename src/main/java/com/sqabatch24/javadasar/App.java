@@ -10,40 +10,36 @@ public class App
 {
 
 
-    public static void main(String[] args) { //berikut adalah contoh array multidimensi, maka kurung sikunya x2 yang artinya, array 2D
-        int[][] x = { //[baris][kolom]
-                {1,2,3,4},
-                {5,6,7,8},
-                {9,10,11,12},
-                {13,14,15,16}
-        };
+    public static void main(String[] args) { 
 
-        System.out.println(x[1][2]); //7, pakai visualisasi tabel excel
-
-        System.out.println(x[3][2]); //15
-
-
-        //kalo langsung dilooping, dia muncul barisnya dulu
- 
-        /*for (int[] baris: x) {
-                for (int value:baris) {
-                        System.out.println(value);
-                }
-        }*/
-
-        for (int baris = 0; baris <x.length;baris++){
-                for (int kolom = 0; kolom< x[baris].length; kolom++){
-                        int cell = x[baris][kolom];
-                        System.out.println("baris ke-"+baris+" kolom ke- "+kolom+ " nilainya adalah= "+cell);
-                }
-        }
-
-                // Challenge
-
+        // Challenge
         // berikut adalah map untuk game
         // map yang sisa bagi 3 = 0 adalah
         // tempat enemy berada, hindari map itu
         // spawn -> nyatet letak koordinat musuh (x % 3 = 0).
+
+        int[][] gameMap = {
+                { 1, 2, 3, 4 },
+                { 5, 6, 7, 8 },
+                { 9, 10, 11, 12 },
+                { 13, 14, 15, 16 }
+        };
+
+        String spawn = "";
+
+        for (int baris = 0; baris < gameMap.length; baris++) {
+            for (int kolom = 0; kolom < gameMap[baris].length; kolom++) {
+                int cell = gameMap[baris][kolom];
+                if (cell % 3 == 0) {
+                    spawn += "\nX: " + baris + "," + "Y: " + kolom;
+                    continue;
+                }
+
+                System.out.println("Safe => X: " + baris + "," + "Y: " + kolom + " " + cell);
+            }
+        }
+
+        System.out.println("Spawn: " + spawn);
 
     }
 
