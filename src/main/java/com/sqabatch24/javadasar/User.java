@@ -1,12 +1,20 @@
 package com.sqabatch24.javadasar;
-
+/* 
 public class User {
-    String nama;
-    String nik;
-    byte umur;
-
-    public void cetakNama(String nama){ //void ini artinya mehthod ini tidak mengembalikan nilai
-        //nama itu modifiernya, bisa diakses
-        System.out.println(nama);
+    private String name;
+    private byte age;
+    public String getName() {
+        return name;
     }
+    public void setName(String name) {
+        this.name = name;
+    }
+    public byte getAge() {
+        return age;
+    }
+    public void setAge(byte age) {
+        this.age = age;
+    }
+    
 }
+*/
