@@ -21,19 +21,30 @@ public class Payment {
     return grandTotal;
   }
 
+
+
   public void summary() {
     for (Cart cart : carts) {
       System.out.println(cart.getProduct().getName());
       System.out.println("Harga: " + cart.getProduct().getPrice());
       System.out.println("Quantity: " + cart.getQuantity());
       System.out.println("Subtotal: " + cart.getSubtotal());
-    }
 
-    // pertotal - diskon 30/50/70
-    System.out.println("Harga before discount: " + grandTotal);
-    System.out.println("Diskon: " + "sample 50%");
-    System.out.println("Harga diskon: " + "masukinb harga diskon");
-    System.out.println("Harga after discount: " + "masukin after diskon");
+    }
+      System.out.println("Harga before discount: " + grandTotal);
+
+      // contoh diskon tambahan 50%
+      int potongan = grandTotal * 50 / 100;
+      int hargaAfter = grandTotal - potongan;
+
+      System.out.println("Diskon: 50% (" + potongan + ")");
+      System.out.println("Harga after discount: " + hargaAfter);
+    
+    // // pertotal - diskon 30/50/70
+    // System.out.println("Harga before discount: " + grandTotal);
+    // System.out.println("Diskon: " + "sample 50% "+ cart.getDiskon());
+    // System.out.println("Harga diskon: " +grandTotal);
+    // System.out.println("Harga after discount: " + grandTotal);
   }
 
   // method buat dapetin harga diskon (diskon yang udeh berbentuk harga)
